@@ -1,12 +1,12 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Local-first LLM HTTP/SSE proxy and prompt-cache debugger",
   "homepage": "https://github.com/pde201/cachelens",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/pde201/cachelens/releases/download/v0.2.0/cachelens-0.2.0-windows-x86_64.zip",
-      "hash": "be8adde526ca9c2823d4f12c2392605af7c4683cdaa367cb2f54abc43ad4c493"
+      "url": "https://github.com/pde201/cachelens/releases/download/v0.3.0/cachelens-0.3.0-windows-x86_64.zip",
+      "hash": "96ad6cb54decbdb675470531899208431ec4576e2e23012fa6e5eeb64e30dee8"
     }
   },
   "bin": [
